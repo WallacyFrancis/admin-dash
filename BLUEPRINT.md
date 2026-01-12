@@ -12,18 +12,18 @@
 - [x] Initialize **shadcn/ui** (`npx shadcn@latest init`).
 - [x] Install Core UI: Button, Card, Sheet, Dropdown, Avatar, Input, Separator, Breadcrumb, Collapsible.
 - [x] Configure `font-geist` or `Inter` (Geist já configurado).
-- [ ] Setup **Zustand** store for Sidebar state.
+- [x] Setup **Zustand** store for Sidebar state (usando SidebarProvider do shadcn).
 
-### ⏳ Phase 2: App Layout (The Shell)
-- [ ] Component: `AppSidebar` (Collapsible, responsive).
-- [ ] Component: `Header` (Breadcrumbs, Theme Toggle, User Profile).
-- [ ] Layout: Create the persistent dashboard shell in `app/dashboard/layout.tsx`.
+### ✅ Phase 2: App Layout (The Shell)
+- [x] Component: `AppSidebar` (Collapsible, responsive).
+- [x] Component: `SiteHeader` (Breadcrumbs, Theme Toggle, User Profile).
+- [x] Layout: Create the persistent dashboard shell in `app/dashboard/layout.tsx`.
 
-### ⏳ Phase 3: Analytics Dashboard (Home)
-- [ ] Lib: Install **Recharts**.
-- [ ] Component: `StatsCards` (Total Revenue, Active Users, etc.).
-- [ ] Component: `OverviewChart` (Bar chart showing monthly data).
-- [ ] Component: `RecentSales` (Simple list).
+### ✅ Phase 3: Analytics Dashboard (Home)
+- [x] Lib: Install **Recharts**.
+- [x] Component: `StatsCards` (Total Revenue, Active Users, etc.).
+- [x] Component: `OverviewChart` (Bar chart showing monthly data).
+- [x] Component: `RecentSales` (Simple list).
 
 ### ⏳ Phase 4: Advanced Data Grid (TanStack Table)
 - [ ] Lib: Install **TanStack Table**.
