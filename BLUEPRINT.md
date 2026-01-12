@@ -7,11 +7,11 @@
 
 ## 2. Implementation Roadmap
 
-### ⏳ Phase 1: Setup & Design System
-- [ ] Initialize Next.js 15 project.
-- [ ] Initialize **shadcn/ui** (`npx shadcn@latest init`).
-- [ ] Install Core UI: Button, Card, Sheet, Dropdown, Avatar.
-- [ ] Configure `font-geist` or `Inter`.
+### ✅ Phase 1: Setup & Design System
+- [x] Initialize Next.js 15 project.
+- [x] Initialize **shadcn/ui** (`npx shadcn@latest init`).
+- [x] Install Core UI: Button, Card, Sheet, Dropdown, Avatar, Input, Separator, Breadcrumb, Collapsible.
+- [x] Configure `font-geist` or `Inter` (Geist já configurado).
 - [ ] Setup **Zustand** store for Sidebar state.
 
 ### ⏳ Phase 2: App Layout (The Shell)
