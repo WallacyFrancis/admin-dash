@@ -31,7 +31,7 @@
 - [x] Feature: `UsersPage` displaying dummy user data.
 - [x] Feature: Row Actions (Edit/Delete).
 
-### ⏳ Phase 5: Forms & Settings
-- [ ] Lib: React Hook Form + Zod.
-- [ ] Page: `SettingsPage` (Profile form).
-- [ ] Feature: Form validation and toast notifications.
+### ✅ Phase 5: Forms & Settings
+- [x] Lib: React Hook Form + Zod.
+- [x] Page: `SettingsPage` (Profile form).
+- [x] Feature: Form validation and toast notifications.
