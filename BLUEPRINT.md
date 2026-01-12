@@ -25,11 +25,11 @@
 - [x] Component: `OverviewChart` (Bar chart showing monthly data).
 - [x] Component: `RecentSales` (Simple list).
 
-### ⏳ Phase 4: Advanced Data Grid (TanStack Table)
-- [ ] Lib: Install **TanStack Table**.
-- [ ] Component: `DataTable` (Reusable component with pagination/sorting).
-- [ ] Feature: `UsersPage` displaying dummy user data.
-- [ ] Feature: Row Actions (Edit/Delete).
+### ✅ Phase 4: Advanced Data Grid (TanStack Table)
+- [x] Lib: Install **TanStack Table**.
+- [x] Component: `DataTable` (Reusable component with pagination/sorting).
+- [x] Feature: `UsersPage` displaying dummy user data.
+- [x] Feature: Row Actions (Edit/Delete).
 
 ### ⏳ Phase 5: Forms & Settings
 - [ ] Lib: React Hook Form + Zod.
